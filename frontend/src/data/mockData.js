@@ -9,7 +9,7 @@ export const mockVideos = [
     views: "1.4B",
     uploadedAt: "13 years ago",
     duration: "3:33",
-    description: "The official video for "Never Gonna Give You Up" by Rick Astley...",
+    description: "The official video for 'Never Gonna Give You Up' by Rick Astley...",
     likes: "15M",
     dislikes: "487K",
     youtubeId: "dQw4w9WgXcQ"
