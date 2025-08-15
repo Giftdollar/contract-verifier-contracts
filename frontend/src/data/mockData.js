@@ -23,7 +23,7 @@ export const mockVideos = [
     views: "4.8B",
     uploadedAt: "11 years ago",
     duration: "4:13",
-    description: "PSY - GANGNAM STYLE(강남스타일) M/V @ https://youtu.be/9bZkp7q19f0...",
+    description: "PSY - GANGNAM STYLE M/V @ https://youtu.be/9bZkp7q19f0...",
     likes: "25M",
     dislikes: "1.2M",
     youtubeId: "9bZkp7q19f0"
